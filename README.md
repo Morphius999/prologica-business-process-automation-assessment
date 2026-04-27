@@ -4,7 +4,9 @@ A clean, lightweight static assessment tool that helps business owners identify 
 
 The assessment covers repetitive manual tasks, data entry, approvals, customer communication, employee communication, reporting, document workflows, CRM operations, accounting handoffs, and system integrations.
 
-Live Demo: Coming soon
+Live Demo: https://morphius999.github.io/prologica-business-process-automation-assessment/
+
+This free assessment was created by Pro Logica to help business owners identify manual workflows and operational bottlenecks that may be good candidates for automation.
 
 Built by Pro Logica: https://www.prologica.ai
 
